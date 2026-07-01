@@ -18,12 +18,17 @@
 **mybatis-spring**
 
 - [EnableMyBatis](io-microsphere-mybatis-spring-annotation-EnableMyBatis)
+- [EnableMyBatisExtension](io-microsphere-mybatis-spring-annotation-EnableMyBatisExtension)
 - [MyBatisBeanDefinitionRegistrar](io-microsphere-mybatis-spring-annotation-MyBatisBeanDefinitionRegistrar)
 - [MyBatisConfiguration](io-microsphere-mybatis-spring-annotation-MyBatisConfiguration)
 - [MyBatisConfigurationBeanDefintionRegistrar](io-microsphere-mybatis-spring-annotation-MyBatisConfigurationBeanDefintionRegistrar)
+- [MyBatisExtensionBeanDefinitionRegistrar](io-microsphere-mybatis-spring-annotation-MyBatisExtensionBeanDefinitionRegistrar)
+- [MyBatisImportBeanDefinitionRegistrar](io-microsphere-mybatis-spring-annotation-MyBatisImportBeanDefinitionRegistrar)
+- [SqlSessionFactoryBeanPostProcessor](io-microsphere-mybatis-spring-annotation-SqlSessionFactoryBeanPostProcessor)
 
 **mybatis-spring-boot**
 
+- [ConditionalOnMyBatisAvailable](io-microsphere-mybatis-spring-boot-autoconfigure-condition-ConditionalOnMyBatisAvailable)
 - [ConditionalOnMyBatisEnabled](io-microsphere-mybatis-spring-boot-autoconfigure-condition-ConditionalOnMyBatisEnabled)
 - [MyBatisAutoConfiguration](io-microsphere-mybatis-spring-boot-autoconfigure-MyBatisAutoConfiguration)
 
